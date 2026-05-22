@@ -1,22 +1,15 @@
-# PAM S.R.L. - sito pronto per Vercel
+# PAM S.R.L. - Sito pronto per Vercel
 
-## Pubblicazione rapida
-1. Crea un account su https://vercel.com
-2. Crea un account su https://github.com
-3. Crea un nuovo repository GitHub, ad esempio `pam-srl-site`
-4. Carica tutti i file contenuti in questa cartella nel repository
-5. Su Vercel seleziona **Add New Project**
-6. Importa il repository GitHub
-7. Lascia le impostazioni automatiche Next.js
-8. Premi **Deploy**
+## Pubblicazione
+1. Estrai questo ZIP.
+2. Carica su GitHub tutti i file e le cartelle contenuti nella cartella estratta.
+3. Vai su Vercel > Add New Project.
+4. Seleziona il repository GitHub.
+5. Lascia i parametri automatici:
+   - Framework: Next.js
+   - Build command: npm run build
+   - Output directory: .next
+6. Premi Deploy.
 
-## Comandi locali
-```bash
-npm install
-npm run dev
-```
-
-Apri http://localhost:3000
-
-## Dominio personalizzato
-Da Vercel: Project > Settings > Domains > Add Domain.
+## Nota tecnica
+Le versioni di Next.js, React e Tailwind sono fissate a versioni stabili per evitare errori di build causati da pacchetti `latest`.
